@@ -11,7 +11,8 @@ CPU Registers
 * Program counter - 16bits
 * Stack pointer - 8bits
 * Status register - 8bits
-* 
- 
+
+The CPU has different addressing modes. An address mode determines where in memory a value is read from.
+Addressing mode is determined by opcode
 
 
